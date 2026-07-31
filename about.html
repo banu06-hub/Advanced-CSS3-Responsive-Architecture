@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about me, my background, skills, and professional experience. Discover what drives my passion for web development.">
+    <meta name="keywords" content="about, background, skills, experience, developer">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="About Me - Your Name">
+    <meta property="og:description" content="Learn about my professional background and expertise.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/about.html">
+    
+    <title>About Me | Professional Portfolio</title>
+    <link rel="canonical" href="https://yourdomain.com/about.html">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner" aria-label="Site header">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <a href="index.html" class="logo" aria-label="Home">Your Name</a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu" role="menubar">
+                    <li><a href="index.html" role="menuitem">Home</a></li>
+                    <li><a href="about.html" role="menuitem" aria-current="page">About</a></li>
+                    <li><a href="portfolio.html" role="menuitem">Portfolio</a></li>
+                    <li><a href="contact.html" role="menuitem">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">About Me</h1>
+                <p class="lead">Full-Stack Developer with a passion for creating accessible, user-centric digital experiences.</p>
+            </div>
+        </section>
+
+        <!-- Bio Section -->
+        <section class="bio-section" aria-labelledby="bio-title">
+            <div class="container">
+                <h2 id="bio-title">My Story</h2>
+                <div class="bio-content">
+                    <img src="images/profile.jpg" alt="Professional headshot showing my smiling face" class="profile-image">
+                    <div class="bio-text">
+                        <p>Hello! I'm a passionate full-stack developer with over 5 years of experience building web applications and digital solutions. My journey in tech started with a curiosity about how things work, which evolved into a professional commitment to writing clean, maintainable code.</p>
+                        
+                        <p>I specialize in creating responsive, accessible, and user-centric interfaces that not only look great but also function flawlessly across all devices and assistive technologies. I believe that good design and accessibility should go hand in hand.</p>
+                        
+                        <p>When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or writing about web development on my blog. I'm always eager to learn and grow as a developer.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section" aria-labelledby="skills-title">
+            <div class="container">
+                <h2 id="skills-title">Core Competencies</h2>
+                <div class="skills-grid" role="region" aria-label="Professional skills and expertise">
+                    
+                    <article class="skill-card" aria-labelledby="frontend-skill">
+                        <h3 id="frontend-skill">Front-End Development</h3>
+                        <ul class="skill-list" aria-label="Front-end technologies">
+                            <li>HTML5 & Semantic Markup</li>
+                            <li>CSS3 & Responsive Design</li>
+                            <li>JavaScript (ES6+)</li>
+                            <li>React & Vue.js</li>
+                            <li>Accessibility (WCAG 2.1)</li>
+                            <li>Performance Optimization</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card" aria-labelledby="backend-skill">
+                        <h3 id="backend-skill">Back-End Development</h3>
+                        <ul class="skill-list" aria-label="Back-end technologies">
+                            <li>Node.js & Express.js</li>
+                            <li>Python & Django</li>
+                            <li>RESTful API Design</li>
+                            <li>Database Design (SQL & NoSQL)</li>
+                            <li>Server Security</li>
+                            <li>Cloud Deployment (AWS)</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card" aria-labelledby="tools-skill">
+                        <h3 id="tools-skill">Tools & Technologies</h3>
+                        <ul class="skill-list" aria-label="Development tools">
+                            <li>Git & GitHub</li>
+                            <li>Docker & Containerization</li>
+                            <li>CI/CD Pipelines</li>
+                            <li>Webpack & Build Tools</li>
+                            <li>Testing Frameworks</li>
+                            <li>Agile Methodologies</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card" aria-labelledby="soft-skill">
+                        <h3 id="soft-skill">Soft Skills</h3>
+                        <ul class="skill-list" aria-label="Professional soft skills">
+                            <li>Team Leadership</li>
+                            <li>Project Management</li>
+                            <li>Client Communication</li>
+                            <li>Problem Solving</li>
+                            <li>Code Review & Mentoring</li>
+                            <li>Technical Documentation</li>
+                        </ul>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section class="experience-section" aria-labelledby="experience-title">
+            <div class="container">
+                <h2 id="experience-title">Professional Experience</h2>
+                <div class="timeline" role="region" aria-label="Work experience timeline">
+                    
+                    <article class="timeline-item" aria-label="Senior Developer position at Tech Company">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3>Senior Full-Stack Developer</h3>
+                            <p class="position-meta"><strong>Tech Company Inc.</strong> | 2022 - Present</p>
+                            <p>Led development of scalable web applications, mentored junior developers, and established best practices for accessibility and performance.</p>
+                            <ul class="accomplishments" aria-label="Key accomplishments">
+                                <li>Improved application performance by 40% through optimization</li>
+                                <li>Implemented WCAG 2.1 accessibility standards across all projects</li>
+                                <li>Trained team of 5 developers on modern web technologies</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-label="Full-Stack Developer position at Digital Agency">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3>Full-Stack Developer</h3>
+                            <p class="position-meta"><strong>Digital Agency Co.</strong> | 2019 - 2022</p>
+                            <p>Developed and maintained multiple client projects using React and Node.js, collaborated with designers and product managers.</p>
+                            <ul class="accomplishments" aria-label="Key accomplishments">
+                                <li>Completed 20+ successful client projects on time and within budget</li>
+                                <li>Reduced page load time from 4s to 1.2s through optimization</li>
+                                <li>Implemented responsive design across all projects</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <article class="timeline-item" aria-label="Junior Developer position at Startup">
+                        <div class="timeline-marker" aria-hidden="true"></div>
+                        <div class="timeline-content">
+                            <h3>Junior Web Developer</h3>
+                            <p class="position-meta"><strong>Tech Startup Ltd.</strong> | 2018 - 2019</p>
+                            <p>Contributed to front-end development using HTML, CSS, and JavaScript. Participated in code reviews and learned industry best practices.</p>
+                            <ul class="accomplishments" aria-label="Key accomplishments">
+                                <li>Built 15+ responsive web pages with pixel-perfect designs</li>
+                                <li>Fixed 100+ bugs and improved code quality</li>
+                                <li>Contributed to internal documentation and training materials</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section class="education-section" aria-labelledby="education-title">
+            <div class="container">
+                <h2 id="education-title">Education & Certifications</h2>
+                <div class="education-grid" role="region" aria-label="Education and certification details">
+                    
+                    <article class="education-card" aria-labelledby="degree-1">
+                        <h3 id="degree-1">Bachelor of Science in Computer Science</h3>
+                        <p class="institution">University of Technology</p>
+                        <p class="year">Graduated 2018</p>
+                        <p class="details">Specialization in Web Development and Software Engineering</p>
+                    </article>
+
+                    <article class="education-card" aria-labelledby="cert-1">
+                        <h3 id="cert-1">Advanced React Development</h3>
+                        <p class="institution">Frontend Masters</p>
+                        <p class="year">Completed 2021</p>
+                        <p class="details">Professional certification in React.js and modern JavaScript</p>
+                    </article>
+
+                    <article class="education-card" aria-labelledby="cert-2">
+                        <h3 id="cert-2">Web Accessibility Specialist</h3>
+                        <p class="institution">International Association of Accessibility Professionals</p>
+                        <p class="year">Completed 2022</p>
+                        <p class="details">WCAG 2.1 AA Accessibility Compliance Certification</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo" aria-label="Site footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul role="navigation" aria-label="Footer navigation">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul role="navigation" aria-label="Social media links">
+                        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">Twitter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul role="navigation" aria-label="Legal pages">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Your Name. All rights reserved. | <a href="sitemap.xml" aria-label="Sitemap">Sitemap</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" async></script>
+</body>
+</html>

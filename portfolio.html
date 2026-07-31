@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View my complete portfolio of web development projects. Featured work includes e-commerce platforms, productivity apps, and responsive websites built with modern technologies.">
+    <meta name="keywords" content="portfolio, projects, web development, case studies, work samples">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Portfolio - Your Name">
+    <meta property="og:description" content="Explore my web development projects and case studies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com/portfolio.html">
+    
+    <title>Portfolio | Web Development Projects</title>
+    <link rel="canonical" href="https://yourdomain.com/portfolio.html">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner" aria-label="Site header">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <a href="index.html" class="logo" aria-label="Home">Your Name</a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu" role="menubar">
+                    <li><a href="index.html" role="menuitem">Home</a></li>
+                    <li><a href="about.html" role="menuitem">About</a></li>
+                    <li><a href="portfolio.html" role="menuitem" aria-current="page">Portfolio</a></li>
+                    <li><a href="contact.html" role="menuitem">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Page Header -->
+        <section class="page-header" aria-labelledby="page-title">
+            <div class="container">
+                <h1 id="page-title">My Portfolio</h1>
+                <p class="lead">Explore a curated selection of web development projects I've built.</p>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="portfolio-section" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 id="projects-title">Featured Work</h2>
+                
+                <div class="project-details" role="region" aria-label="Detailed project case studies">
+                    
+                    <!-- Project 1 -->
+                    <article class="project-showcase" id="project-1" aria-labelledby="project-1-title">
+                        <div class="project-header">
+                            <h3 id="project-1-title">E-Commerce Platform</h3>
+                            <p class="project-date">2023 - 2024</p>
+                        </div>
+                        
+                        <div class="project-body">
+                            <img src="images/project-1-detail.jpg" alt="Screenshot of e-commerce platform showing product listings and shopping cart interface" class="project-showcase-image">
+                            
+                            <div class="project-description">
+                                <h4>Overview</h4>
+                                <p>A full-featured e-commerce platform built with modern technologies. The application handles product management, user authentication, shopping cart functionality, and secure payment processing.</p>
+                                
+                                <h4>Key Features</h4>
+                                <ul class="feature-list" aria-label="Project features">
+                                    <li>Responsive product catalog with filtering and search</li>
+                                    <li>Secure user authentication and profile management</li>
+                                    <li>Shopping cart with real-time updates</li>
+                                    <li>Stripe payment integration</li>
+                                    <li>Order tracking and history</li>
+                                    <li>Admin dashboard for inventory management</li>
+                                </ul>
+                                
+                                <h4>Technologies Used</h4>
+                                <ul class="tech-list" aria-label="Technologies">
+                                    <li>React.js (Frontend)</li>
+                                    <li>Node.js & Express (Backend)</li>
+                                    <li>MongoDB (Database)</li>
+                                    <li>Stripe API</li>
+                                    <li>JWT Authentication</li>
+                                </ul>
+                                
+                                <h4>Accessibility & Performance</h4>
+                                <ul class="achievement-list" aria-label="Accessibility and performance achievements">
+                                    <li><strong>Lighthouse Score:</strong> 98/100</li>
+                                    <li><strong>Accessibility:</strong> WCAG 2.1 AA compliant</li>
+                                    <li><strong>Page Load Time:</strong> 1.8 seconds</li>
+                                    <li><strong>Mobile Responsive:</strong> 100% compatible</li>
+                                </ul>
+                                
+                                <div class="project-actions">
+                                    <a href="#" class="button" aria-label="View live demo of E-Commerce Platform">View Live Demo</a>
+                                    <a href="#" class="button button-secondary" aria-label="View source code on GitHub">View Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-showcase" id="project-2" aria-labelledby="project-2-title">
+                        <div class="project-header">
+                            <h3 id="project-2-title">Task Management Application</h3>
+                            <p class="project-date">2022 - 2023</p>
+                        </div>
+                        
+                        <div class="project-body">
+                            <img src="images/project-2-detail.jpg" alt="Screenshot of task management app showing to-do lists, calendar, and task organization interface" class="project-showcase-image">
+                            
+                            <div class="project-description">
+                                <h4>Overview</h4>
+                                <p>A productivity-focused task management application designed to help users organize and track their work. Features real-time synchronization and an intuitive user interface.</p>
+                                
+                                <h4>Key Features</h4>
+                                <ul class="feature-list" aria-label="Project features">
+                                    <li>Create, edit, and delete tasks with priorities</li>
+                                    <li>Organize tasks into projects and categories</li>
+                                    <li>Calendar view with deadline tracking</li>
+                                    <li>Real-time notifications</li>
+                                    <li>Collaborative task sharing</li>
+                                    <li>Export tasks to multiple formats</li>
+                                </ul>
+                                
+                                <h4>Technologies Used</h4>
+                                <ul class="tech-list" aria-label="Technologies">
+                                    <li>Vue.js (Frontend)</li>
+                                    <li>Firebase (Backend)</li>
+                                    <li>Tailwind CSS</li>
+                                    <li>Vue Router</li>
+                                    <li>Chart.js</li>
+                                </ul>
+                                
+                                <h4>Accessibility & Performance</h4>
+                                <ul class="achievement-list" aria-label="Accessibility and performance achievements">
+                                    <li><strong>Lighthouse Score:</strong> 99/100</li>
+                                    <li><strong>Accessibility:</strong> WCAG 2.1 AA compliant</li>
+                                    <li><strong>Page Load Time:</strong> 1.2 seconds</li>
+                                    <li><strong>Users:</strong> 5000+ active users</li>
+                                </ul>
+                                
+                                <div class="project-actions">
+                                    <a href="#" class="button" aria-label="View live demo of Task Management Application">View Live Demo</a>
+                                    <a href="#" class="button button-secondary" aria-label="View source code on GitHub">View Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-showcase" id="project-3" aria-labelledby="project-3-title">
+                        <div class="project-header">
+                            <h3 id="project-3-title">Weather Dashboard</h3>
+                            <p class="project-date">2022</p>
+                        </div>
+                        
+                        <div class="project-body">
+                            <img src="images/project-3-detail.jpg" alt="Screenshot of weather dashboard showing current weather conditions, forecast, and temperature charts" class="project-showcase-image">
+                            
+                            <div class="project-description">
+                                <h4>Overview</h4>
+                                <p>A responsive weather application that provides real-time weather data with interactive visualizations and location-based forecasts.</p>
+                                
+                                <h4>Key Features</h4>
+                                <ul class="feature-list" aria-label="Project features">
+                                    <li>Real-time weather data by location</li>
+                                    <li>7-day weather forecast</li>
+                                    <li>Interactive weather charts and graphs</li>
+                                    <li>Location search and geolocation</li>
+                                    <li>Temperature unit conversion</li>
+                                    <li>Saved favorite locations</li>
+                                </ul>
+                                
+                                <h4>Technologies Used</h4>
+                                <ul class="tech-list" aria-label="Technologies">
+                                    <li>React.js</li>
+                                    <li>OpenWeather API</li>
+                                    <li>Chart.js</li>
+                                    <li>Geolocation API</li>
+                                    <li>CSS Grid & Flexbox</li>
+                                </ul>
+                                
+                                <h4>Accessibility & Performance</h4>
+                                <ul class="achievement-list" aria-label="Accessibility and performance achievements">
+                                    <li><strong>Lighthouse Score:</strong> 97/100</li>
+                                    <li><strong>Accessibility:</strong> WCAG 2.1 AA compliant</li>
+                                    <li><strong>Page Load Time:</strong> 1.5 seconds</li>
+                                    <li><strong>Mobile Optimized:</strong> Yes</li>
+                                </ul>
+                                
+                                <div class="project-actions">
+                                    <a href="#" class="button" aria-label="View live demo of Weather Dashboard">View Live Demo</a>
+                                    <a href="#" class="button button-secondary" aria-label="View source code on GitHub">View Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-showcase" id="project-4" aria-labelledby="project-4-title">
+                        <div class="project-header">
+                            <h3 id="project-4-title">Blog Platform</h3>
+                            <p class="project-date">2021 - 2022</p>
+                        </div>
+                        
+                        <div class="project-body">
+                            <img src="images/project-4-detail.jpg" alt="Screenshot of blog platform showing article layout, comments section, and sidebar with categories" class="project-showcase-image">
+                            
+                            <div class="project-description">
+                                <h4>Overview</h4>
+                                <p>A feature-rich blogging platform that enables users to create, publish, and share content with built-in SEO optimization and community features.</p>
+                                
+                                <h4>Key Features</h4>
+                                <ul class="feature-list" aria-label="Project features">
+                                    <li>Rich text editor for creating articles</li>
+                                    <li>Category and tag organization</li>
+                                    <li>Comments and discussion system</li>
+                                    <li>User profiles and following system</li>
+                                    <li>Search functionality</li>
+                                    <li>Social media sharing</li>
+                                </ul>
+                                
+                                <h4>Technologies Used</h4>
+                                <ul class="tech-list" aria-label="Technologies">
+                                    <li>Next.js</li>
+                                    <li>PostgreSQL</li>
+                                    <li>Prisma ORM</li>
+                                    <li>TailwindCSS</li>
+                                    <li>Next-Auth</li>
+                                </ul>
+                                
+                                <h4>Accessibility & Performance</h4>
+                                <ul class="achievement-list" aria-label="Accessibility and performance achievements">
+                                    <li><strong>Lighthouse Score:</strong> 100/100</li>
+                                    <li><strong>Accessibility:</strong> WCAG 2.1 AAA compliant</li>
+                                    <li><strong>SEO Score:</strong> 100/100</li>
+                                    <li><strong>Core Web Vitals:</strong> All Green</li>
+                                </ul>
+                                
+                                <div class="project-actions">
+                                    <a href="#" class="button" aria-label="View live demo of Blog Platform">View Live Demo</a>
+                                    <a href="#" class="button button-secondary" aria-label="View source code on GitHub">View Code</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Offered -->
+        <section class="services-section" aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title">Services I Offer</h2>
+                <div class="services-grid" role="region" aria-label="Professional services">
+                    
+                    <article class="service-card" aria-labelledby="service-1">
+                        <h3 id="service-1">Web Development</h3>
+                        <p>Full-stack web development services including front-end and back-end development, API design, and database architecture.</p>
+                    </article>
+
+                    <article class="service-card" aria-labelledby="service-2">
+                        <h3 id="service-2">Accessibility Consulting</h3>
+                        <p>Audit and improve your website's accessibility. WCAG 2.1 compliance, accessibility testing, and training.</p>
+                    </article>
+
+                    <article class="service-card" aria-labelledby="service-3">
+                        <h3 id="service-3">Performance Optimization</h3>
+                        <p>Improve site speed and performance. Code optimization, image compression, and Core Web Vitals enhancement.</p>
+                    </article>
+
+                    <article class="service-card" aria-labelledby="service-4">
+                        <h3 id="service-4">SEO Implementation</h3>
+                        <p>Technical SEO, semantic HTML optimization, meta tag management, and structured data implementation.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo" aria-label="Site footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul role="navigation" aria-label="Footer navigation">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul role="navigation" aria-label="Social media links">
+                        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">Twitter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul role="navigation" aria-label="Legal pages">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Your Name. All rights reserved. | <a href="sitemap.xml" aria-label="Sitemap">Sitemap</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" async></script>
+</body>
+</html>

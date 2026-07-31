@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio showcasing professional work, projects, and experience. Discover my latest creations and achievements.">
+    <meta name="keywords" content="portfolio, professional, projects, experience, creative">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Professional Portfolio - Your Name">
+    <meta property="og:description" content="Explore my professional portfolio and latest projects.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta name="theme-color" content="#2c3e50">
+    
+    <title>Professional Portfolio | Your Name</title>
+    <link rel="canonical" href="https://yourdomain.com">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Skip to main content link for keyboard navigation -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header role="banner" aria-label="Site header">
+        <nav role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <a href="index.html" class="logo" aria-current="page">Your Name</a>
+                <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul id="nav-menu" class="nav-menu" role="menubar">
+                    <li><a href="index.html" role="menuitem" aria-current="page">Home</a></li>
+                    <li><a href="about.html" role="menuitem">About</a></li>
+                    <li><a href="portfolio.html" role="menuitem">Portfolio</a></li>
+                    <li><a href="contact.html" role="menuitem">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title">Welcome to My Portfolio</h1>
+                <p class="hero-subtitle">Full-Stack Developer & Creative Problem Solver</p>
+                <p class="hero-description">I craft elegant digital experiences with modern technologies and thoughtful design.</p>
+                <a href="portfolio.html" class="cta-button" aria-label="View my portfolio projects">View My Work</a>
+            </div>
+        </section>
+
+        <!-- Featured Projects Section -->
+        <section class="featured-projects" aria-labelledby="featured-title">
+            <div class="container">
+                <h2 id="featured-title">Featured Projects</h2>
+                <div class="projects-grid" role="region" aria-label="Featured projects showcase">
+                    
+                    <article class="project-card" aria-label="Project: E-commerce Platform">
+                        <img src="images/project-1.jpg" alt="E-commerce platform dashboard showing product management interface" class="project-image">
+                        <div class="project-info">
+                            <h3>E-commerce Platform</h3>
+                            <p>Full-stack application with React, Node.js, and MongoDB. Features include product management, user authentication, and payment integration.</p>
+                            <ul class="tech-stack" aria-label="Technologies used">
+                                <li>React</li>
+                                <li>Node.js</li>
+                                <li>MongoDB</li>
+                                <li>Stripe API</li>
+                            </ul>
+                            <a href="portfolio.html#project-1" class="project-link" aria-label="View E-commerce Platform project details">Learn More</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" aria-label="Project: Task Management App">
+                        <img src="images/project-2.jpg" alt="Task management application interface with todo lists and calendar view" class="project-image">
+                        <div class="project-info">
+                            <h3>Task Management App</h3>
+                            <p>Intuitive productivity application built with Vue.js and Firebase. Users can create, organize, and track tasks with real-time synchronization.</p>
+                            <ul class="tech-stack" aria-label="Technologies used">
+                                <li>Vue.js</li>
+                                <li>Firebase</li>
+                                <li>Tailwind CSS</li>
+                            </ul>
+                            <a href="portfolio.html#project-2" class="project-link" aria-label="View Task Management App project details">Learn More</a>
+                        </div>
+                    </article>
+
+                    <article class="project-card" aria-label="Project: Weather Dashboard">
+                        <img src="images/project-3.jpg" alt="Weather dashboard displaying real-time weather information and forecasts" class="project-image">
+                        <div class="project-info">
+                            <h3>Weather Dashboard</h3>
+                            <p>Beautiful weather application with real-time data from OpenWeather API. Responsive design with interactive charts and location services.</p>
+                            <ul class="tech-stack" aria-label="Technologies used">
+                                <li>React</li>
+                                <li>OpenWeather API</li>
+                                <li>Chart.js</li>
+                            </ul>
+                            <a href="portfolio.html#project-3" class="project-link" aria-label="View Weather Dashboard project details">Learn More</a>
+                        </div>
+                    </article>
+
+                </div>
+                <div class="section-cta">
+                    <a href="portfolio.html" class="button" aria-label="View all projects in my portfolio">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Preview Section -->
+        <section class="about-preview" aria-labelledby="about-preview-title">
+            <div class="container">
+                <h2 id="about-preview-title">About Me</h2>
+                <div class="about-content">
+                    <p>I'm a passionate developer with 5+ years of experience building web applications and digital solutions. I specialize in creating responsive, accessible, and user-centric interfaces that solve real-world problems.</p>
+                    <p>My expertise spans front-end development, back-end architecture, and everything in between. I'm committed to writing clean, maintainable code and staying updated with the latest technologies.</p>
+                    <a href="about.html" class="button" aria-label="Read more about my background and skills">Read More About Me</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section" aria-labelledby="cta-title">
+            <div class="container">
+                <h2 id="cta-title">Let's Work Together</h2>
+                <p>Have a project in mind? I'd love to hear about it. Get in touch and let's create something amazing.</p>
+                <a href="contact.html" class="cta-button" aria-label="Contact me to discuss your project">Start a Conversation</a>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo" aria-label="Site footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul role="navigation" aria-label="Footer navigation">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Connect</h3>
+                    <ul role="navigation" aria-label="Social media links">
+                        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+                        <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">LinkedIn</a></li>
+                        <li><a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter profile">Twitter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul role="navigation" aria-label="Legal pages">
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Your Name. All rights reserved. | <a href="sitemap.xml" aria-label="Sitemap">Sitemap</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js" async></script>
+</body>
+</html>
