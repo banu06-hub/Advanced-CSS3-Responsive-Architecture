@@ -1,4 +1,71 @@
 // ===============================================
+// THEME TOGGLE (light / dark via CSS custom props)
+// ===============================================
+
+(function initTheme() {
+    const toggle = document.querySelector('.theme-toggle');
+    const root = document.documentElement;
+    const stored = localStorage.getItem('portfolio-theme');
+
+    // Respect saved preference, otherwise the system colour-scheme default
+    if (stored === 'dark' || stored === 'light') {
+        root.setAttribute('data-theme', stored);
+    }
+
+    if (toggle) {
+        toggle.addEventListener('click', () => {
+            const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-theme', next);
+            localStorage.setItem('portfolio-theme', next);
+            toggle.setAttribute('aria-pressed', next === 'dark');
+        });
+    }
+})();
+
+// ===============================================
+// ANIMATED BACKGROUND TOGGLE (aurora theme)
+// ===============================================
+
+(function initBackgroundToggle() {
+    const toggle = document.querySelector('.bg-toggle');
+    if (!toggle) return;
+
+    if (localStorage.getItem('portfolio-bg') === 'aurora') {
+        document.body.classList.add('bg-aurora');
+        toggle.setAttribute('aria-pressed', 'true');
+    }
+
+    toggle.addEventListener('click', () => {
+        const active = document.body.classList.toggle('bg-aurora');
+        localStorage.setItem('portfolio-bg', active ? 'aurora' : 'static');
+        toggle.setAttribute('aria-pressed', active);
+    });
+})();
+
+// ===============================================
+// REVEAL-ON-SCROLL
+// ===============================================
+
+(function initReveal() {
+    const items = document.querySelectorAll('.reveal');
+    if (!items.length) return;
+
+    if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries, obs) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('in-view');
+                    obs.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.15, rootMargin: '0px 0px -10% 0px' });
+        items.forEach(el => io.observe(el));
+    } else {
+        items.forEach(el => el.classList.add('in-view'));
+    }
+})();
+
+// ===============================================
 // MOBILE MENU TOGGLE
 // ===============================================
 

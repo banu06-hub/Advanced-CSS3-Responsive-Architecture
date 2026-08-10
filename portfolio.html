@@ -24,6 +24,11 @@
         <nav role="navigation" aria-label="Main navigation">
             <div class="nav-container">
                 <a href="index.html" class="logo" aria-label="Home">Your Name</a>
+                <button class="bg-toggle" aria-label="Toggle animated aurora background" aria-pressed="false" title="Animated background"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9z"/></svg></button>
+                <button class="theme-toggle" aria-label="Toggle light or dark theme" aria-pressed="false">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                </button>
                 <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
                     <span></span>
                     <span></span>
@@ -56,7 +61,7 @@
                 <div class="project-details" role="region" aria-label="Detailed project case studies">
                     
                     <!-- Project 1 -->
-                    <article class="project-showcase" id="project-1" aria-labelledby="project-1-title">
+                    <article class="project-showcase reveal" id="project-1" aria-labelledby="project-1-title">
                         <div class="project-header">
                             <h3 id="project-1-title">E-Commerce Platform</h3>
                             <p class="project-date">2023 - 2024</p>
@@ -105,7 +110,7 @@
                     </article>
 
                     <!-- Project 2 -->
-                    <article class="project-showcase" id="project-2" aria-labelledby="project-2-title">
+                    <article class="project-showcase reveal" id="project-2" aria-labelledby="project-2-title">
                         <div class="project-header">
                             <h3 id="project-2-title">Task Management Application</h3>
                             <p class="project-date">2022 - 2023</p>
@@ -154,7 +159,7 @@
                     </article>
 
                     <!-- Project 3 -->
-                    <article class="project-showcase" id="project-3" aria-labelledby="project-3-title">
+                    <article class="project-showcase reveal" id="project-3" aria-labelledby="project-3-title">
                         <div class="project-header">
                             <h3 id="project-3-title">Weather Dashboard</h3>
                             <p class="project-date">2022</p>
@@ -203,7 +208,7 @@
                     </article>
 
                     <!-- Project 4 -->
-                    <article class="project-showcase" id="project-4" aria-labelledby="project-4-title">
+                    <article class="project-showcase reveal" id="project-4" aria-labelledby="project-4-title">
                         <div class="project-header">
                             <h3 id="project-4-title">Blog Platform</h3>
                             <p class="project-date">2021 - 2022</p>
@@ -261,22 +266,22 @@
                 <h2 id="services-title">Services I Offer</h2>
                 <div class="services-grid" role="region" aria-label="Professional services">
                     
-                    <article class="service-card" aria-labelledby="service-1">
+                    <article class="service-card reveal" aria-labelledby="service-1">
                         <h3 id="service-1">Web Development</h3>
                         <p>Full-stack web development services including front-end and back-end development, API design, and database architecture.</p>
                     </article>
 
-                    <article class="service-card" aria-labelledby="service-2">
+                    <article class="service-card reveal" aria-labelledby="service-2">
                         <h3 id="service-2">Accessibility Consulting</h3>
                         <p>Audit and improve your website's accessibility. WCAG 2.1 compliance, accessibility testing, and training.</p>
                     </article>
 
-                    <article class="service-card" aria-labelledby="service-3">
+                    <article class="service-card reveal" aria-labelledby="service-3">
                         <h3 id="service-3">Performance Optimization</h3>
                         <p>Improve site speed and performance. Code optimization, image compression, and Core Web Vitals enhancement.</p>
                     </article>
 
-                    <article class="service-card" aria-labelledby="service-4">
+                    <article class="service-card reveal" aria-labelledby="service-4">
                         <h3 id="service-4">SEO Implementation</h3>
                         <p>Technical SEO, semantic HTML optimization, meta tag management, and structured data implementation.</p>
                     </article>

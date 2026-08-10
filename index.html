@@ -26,6 +26,11 @@
         <nav role="navigation" aria-label="Main navigation">
             <div class="nav-container">
                 <a href="index.html" class="logo" aria-current="page">Your Name</a>
+                <button class="bg-toggle" aria-label="Toggle animated aurora background" aria-pressed="false" title="Animated background"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 16l.9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9z"/></svg></button>
+                <button class="theme-toggle" aria-label="Toggle light or dark theme" aria-pressed="false">
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+                </button>
                 <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
                     <span></span>
                     <span></span>
@@ -58,7 +63,7 @@
                 <h2 id="featured-title">Featured Projects</h2>
                 <div class="projects-grid" role="region" aria-label="Featured projects showcase">
                     
-                    <article class="project-card" aria-label="Project: E-commerce Platform">
+                    <article class="project-card reveal" aria-label="Project: E-commerce Platform">
                         <img src="images/project-1.jpg" alt="E-commerce platform dashboard showing product management interface" class="project-image">
                         <div class="project-info">
                             <h3>E-commerce Platform</h3>
@@ -73,7 +78,7 @@
                         </div>
                     </article>
 
-                    <article class="project-card" aria-label="Project: Task Management App">
+                    <article class="project-card reveal" aria-label="Project: Task Management App">
                         <img src="images/project-2.jpg" alt="Task management application interface with todo lists and calendar view" class="project-image">
                         <div class="project-info">
                             <h3>Task Management App</h3>
@@ -87,7 +92,7 @@
                         </div>
                     </article>
 
-                    <article class="project-card" aria-label="Project: Weather Dashboard">
+                    <article class="project-card reveal" aria-label="Project: Weather Dashboard">
                         <img src="images/project-3.jpg" alt="Weather dashboard displaying real-time weather information and forecasts" class="project-image">
                         <div class="project-info">
                             <h3>Weather Dashboard</h3>
