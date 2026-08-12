@@ -94,7 +94,7 @@
                     <section class="contact-form-section" aria-labelledby="form-title">
                         <h2 id="form-title">Send Me a Message</h2>
                         
-                        <form id="contact-form" class="contact-form" aria-label="Contact form" novalidate>
+                        <form id="contact-form" class="contact-form" aria-label="Contact form" action="process-form.php" method="POST" novalidate>
                             <!-- Form Status Messages (Hidden by default) -->
                             <div id="form-status" class="form-status" role="status" aria-live="polite" aria-atomic="true" style="display: none;"></div>
 
@@ -218,7 +218,7 @@
                                     required 
                                     aria-required="true"
                                     aria-describedby="privacy-error">
-                                <label for="privacy" class="checkbox-label">I agree to the <a href="#privacy-policy" aria-label="Privacy policy">Privacy Policy</a> and <a href="#terms" aria-label="Terms of service">Terms of Service</a> <span aria-label="required">*</span></label>
+                                <label for="privacy" class="checkbox-label">I agree to the <a href="legal.html#privacy" aria-label="Privacy policy">Privacy Policy</a> and <a href="legal.html#terms" aria-label="Terms of service">Terms of Service</a> <span aria-label="required">*</span></label>
                                 <div id="privacy-error" class="form-error" role="alert" aria-live="polite"></div>
                             </div>
 
@@ -295,8 +295,8 @@
                 <div class="footer-section">
                     <h3>Legal</h3>
                     <ul role="navigation" aria-label="Legal pages">
-                        <li><a href="#privacy">Privacy Policy</a></li>
-                        <li><a href="#terms">Terms of Service</a></li>
+                        <li><a href="legal.html#privacy">Privacy Policy</a></li>
+                        <li><a href="legal.html#terms">Terms of Service</a></li>
                     </ul>
                 </div>
             </div>
