@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Advanced CSS3 & Responsive Architecture
 
 A pixel-perfect, fully responsive portfolio website built with advanced CSS3 and modern layout architectures. This project transforms a semantic HTML5 portfolio into a visually stunning experience that adapts flawlessly across all device screen sizes (mobile, tablet, desktop).
